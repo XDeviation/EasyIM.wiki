@@ -1,0 +1,2 @@
+- Enter `2` to log in to an existing account
+- You need to enter the user name and password in order on the login interface, the server will automatically determine whether the user exists and the password is correct.

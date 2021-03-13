@@ -1,0 +1,2 @@
+- Enter `1` to register a new user
+- You need to enter the user name and password in order on the new user registration interface. The user name must be within 6-100, and the password must be within 6-20. After that, you will get a friend key that is the same as the existing user name. You can add friends by searching for the friend key of others.

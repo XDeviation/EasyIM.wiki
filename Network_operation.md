@@ -1,0 +1,5 @@
+- Clone all the files in the Server folder to your server, and run the `make` command in this folder
+- Clone all files in the two folders Print and Read to the local
+- Insert 102 of Read_Main.cpp `serv_addr.sin_addr.s_addr = inet_addr ("127.0.0.1");` Change the IP address (127.0.0.1) to the address of your server in the statement, and run the `make` command in the Print and Read folders
+- Empty the `userdata` file in the Server folder
+- Run `Server`, `Read`, `Print` in sequence, and enter all instructions at `Read`

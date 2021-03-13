@@ -1,0 +1,3 @@
+- Clone all files to the local, and run the `make` command in the Print, Read, Server folder
+- Empty the `userdata` file in the Server folder
+- Run `Server`, `Read`, `Print` in sequence, and enter all instructions at `Read`
